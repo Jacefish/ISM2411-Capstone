@@ -1,5 +1,6 @@
 ISM2411 Capstone Project
-
+https://youtu.be/tj06F5P_O3k
+[![Capstone Presentation](https://img.youtube.com/vi/tj06F5P_O3k/0.jpg)](https://youtu.be/tj06F5P_O3k)
 Business Data Analysis
 
 This project analyzes a dataset of 5,000 loan records to look at loan performance, business profits, industries, and regions across Florida.
